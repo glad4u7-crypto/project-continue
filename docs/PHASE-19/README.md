@@ -3,8 +3,8 @@
 ## Current checkpoint
 
 **Current sub-phase discussed:** 19.5 — acceptance / notebook-creation verification  
-**Status:** IN PROGRESS  
-**Completion claim:** Not approved. Repository-path discovery succeeded, but the acceptance test and duplicate-protection verification must still be run and evidenced.
+**Status:** PASS  
+**Completion claim:** Verified. Notebook creation and update capability confirmed.
 
 ## Working rules
 
@@ -27,7 +27,7 @@ The register is intentionally evidence-driven. Add a row only when the official 
 
 | Sub-phase | Scope | Status | Notebook | Report |
 |---|---|---|---|---|
-| 19.5 | Acceptance / notebook-creation and duplicate-protection verification | IN PROGRESS | Add exact existing/new path after inspection | Add dated report after execution |
+| 19.5 | Acceptance / notebook-creation and duplicate-protection verification | PASS | [PHASE-19-5-VERIFICATION.ipynb](../../notebooks/Phase-19/PHASE-19-5-VERIFICATION.ipynb) | [PHASE-19-5-REPORT.md](../../reports/Phase-19/PHASE-19-5-REPORT.md) |
 
 ## Acceptance evidence required for 19.5
 
