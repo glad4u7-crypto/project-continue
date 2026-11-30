@@ -1,48 +1,58 @@
 # Phase 20 — Live Progress Tracker
 
-**Overall:** PHASE 20.0 COMPLETE / PHASE 20.1 AUDIT COMPLETE WITH 4 UNAVAILABLE LIMITATIONS / PHASE 20.2 REVIEW COMPLETE WITH 2 UNAVAILABLE LIMITATIONS  
-**Last updated:** 2026-11-28 (Asia/Kolkata)  
-**Plan branch:** docs/phase-20-master-checklist
+**Last updated:** 2026-11-30 (Asia/Kolkata)  
+**Repository:** `glad4u7-crypto/project-continue`  
+**Plan branch:** `docs/phase-20-master-checklist`  
+**Canonical checklist:** [`docs/PHASE-20-UNIT-CHECKPOINT-REGISTER.md`](../../docs/PHASE-20-UNIT-CHECKPOINT-REGISTER.md)
 
-## Parent phase status
+## Verified progress by parent phase
 
-| Phase | Status | Passed units | Total units | Latest evidence | Next action |
-|---|---|---:|---:|---|---|
-| 20.0 Phase 19 handoff ও entry gate | COMPLETE | 7 | 7 | GitHub Actions CI run 46021825415; 2026-11-28 U20-0-04 notebook read-back addendum | All 7 units PASS; uploaded notebook matches reported 714-byte size and SHA-256; proceed to 20.1 without Colab/Codespaces |
-| 20.1 GitHub capability ও permission audit | AUDIT COMPLETE — 4 UNAVAILABLE | 8 | 12 | `reports/Phase-20/2026-11-28-Phase20-1-GitHub-Capability-Audit.md`; PR #70 CI run `46093587157` PASS (321 tests) | 8 PASS; 4 connector capabilities UNAVAILABLE (workflow dispatch, Codespaces lifecycle, Secrets/Variables write, direct Colab execution); proceed to 20.2 with these hard constraints |
-| 20.2 Authentication ও least-privilege security | REVIEW COMPLETE — 2 UNAVAILABLE | 7 | 9 | `reports/Phase-20/2026-11-28-Phase20-2-Authentication-Least-Privilege-Review.md` | 7 PASS; U20-2-06 Secret Store verification and U20-2-08 revoked-credential fail-closed test UNAVAILABLE; parent exit gate remains open |
-| 20.3 Secure dispatcher ও command protocol | NOT STARTED | 0 | 9 | Initial planning baseline only | Complete in order; see unit register |
-| 20.4 Ephemeral execution runner | NOT STARTED | 0 | 10 | Initial planning baseline only | Complete in order; see unit register |
-| 20.5 Repository read/write ও patch workflow | NOT STARTED | 0 | 11 | Initial planning baseline only | Complete in order; see unit register |
-| 20.6 Python compile, unit test ও debugging | NOT STARTED | 0 | 11 | Initial planning baseline only | Complete in order; see unit register |
-| 20.7 Notebook inventory, create, read ও execute | NOT STARTED | 0 | 12 | Initial planning baseline only | Complete in order; see unit register |
-| 20.8 SQLite, backup ও recovery safety | NOT STARTED | 0 | 10 | Initial planning baseline only | Complete in order; see unit register |
-| 20.9 Streamlit ও browser acceptance | NOT STARTED | 0 | 11 | Initial planning baseline only | Complete in order; see unit register |
-| 20.10 Recovery, idempotency ও resumability | NOT STARTED | 0 | 10 | Initial planning baseline only | Complete in order; see unit register |
-| 20.11 ChatGPT end-to-end orchestration | NOT STARTED | 0 | 10 | Initial planning baseline only | Complete in order; see unit register |
-| 20.12 Security, free-tier ও operational readiness | NOT STARTED | 0 | 10 | Initial planning baseline only | Complete in order; see unit register |
-| 20.13 Final integration, release ও handoff | NOT STARTED | 0 | 10 | Initial planning baseline only | Complete in order; see unit register |
+| Phase | Scope | PASS | UNAVAILABLE | NOT STARTED | Status / next action |
+|---|---|---:|---:|---:|---|
+| 20.0 | Phase 19 handoff and entry gate | 7/7 | 0 | 0 | COMPLETE; evidence-backed |
+| 20.1 | GitHub capability and permission audit | 8/12 | 4 | 0 | Audit recorded; four connector limitations remain unresolved |
+| 20.2 | Authentication and least-privilege security | 7/9 | 2 | 0 | Review recorded; Secret Store verification and revoked-credential test unavailable |
+| 20.3 | Secure dispatcher and command protocol | 9/9 | 0 | 0 | Unit register records all nine PASS |
+| 20.4 | Ephemeral execution runner | 10/10 | 0 | 0 | Unit register records all ten PASS |
+| 20.5 | Repository read/write and patch workflow | 11/11 | 0 | 0 | Unit register records all eleven PASS |
+| 20.6 | Python compile, unit tests and debugging | 0/11 | 0 | 11 | NOT STARTED; next execution phase after prerequisite review |
+| 20.7 | Notebook inventory, create, read and execute | 0/12 | 0 | 12 | NOT STARTED |
+| 20.8 | SQLite, backup and recovery safety | 0/10 | 0 | 10 | NOT STARTED |
+| 20.9 | Streamlit and browser acceptance | 0/11 | 0 | 11 | NOT STARTED |
+| 20.10 | Recovery, idempotency and resumability | 0/10 | 0 | 10 | NOT STARTED |
+| 20.11 | ChatGPT end-to-end orchestration | 0/10 | 0 | 10 | NOT STARTED |
+| 20.12 | Security, free-tier and operational readiness | 0/10 | 0 | 10 | NOT STARTED |
+| 20.13 | Final integration, release and handoff | 0/10 | 0 | 10 | NOT STARTED |
 
-## Global counters
+## Global counters — reconciled from the 142 unit rows
 
-- Total atomic checkpoints: 142
-- PASS: 22 (20.0: 7; 20.1: 8; 20.2: 7)
-- FAIL: 0
-- BLOCKED: 0
-- UNAVAILABLE: 6 (20.1: 4; 20.2: 2)
-- NOT STARTED: 114
-- Phase 20.0 exit gate: COMPLETE
-- Phase 20.1 capability audit: COMPLETE WITH 4 UNAVAILABLE LIMITATIONS; all 12 units have explicit evidence-backed dispositions.
-- Phase 20.2 progress: 7/9 PASS; U20-2-06 and U20-2-08 are UNAVAILABLE with reasons in the review report. Parent exit gate is not complete.
+- **Total atomic checkpoints:** 142
+- **PASS:** 52
+- **UNAVAILABLE:** 6
+- **NOT STARTED:** 84
+- **FAIL:** 0 recorded
+- **BLOCKED:** 0 recorded
+- **IN PROGRESS:** 0 recorded
 
-## Update rules
+The counts above are reconciled against the canonical unit register on this branch. Earlier tracker values (22 PASS / 114 NOT STARTED) were stale and are superseded by this reconciliation. The six UNAVAILABLE items are not PASS. Phase 20 is not complete.
 
-1. Update this tracker only after updating the corresponding unit checkpoint with evidence.
-2. Do not convert a planned task, code review, merge, or unit-test result into a real integration PASS.
-3. Preserve dated reports and prior failed-run evidence.
-4. Work sequentially: resolve the first non-PASS required checkpoint before proceeding, unless it is formally BLOCKED and its dependency is documented.
-5. Do not merge to main or change live services/data without explicit approval.
+## Immediate continuation rule
 
+1. Read the canonical register and preserve all existing evidence links.
+2. Resolve or explicitly disposition the six UNAVAILABLE capability limitations; do not relabel them PASS.
+3. Continue with the first eligible NOT STARTED unit in dependency order. The 20.6–20.9 draft PRs or code artifacts do not change checkpoint status unless the canonical register contains matching evidence-backed PASS entries.
+4. For every completed unit, record timestamp (Asia/Kolkata), repository, branch, exact commit SHA, test/run ID, result, report/artifact link and sanitized output summary.
+5. Run tests on the exact commit being accepted. Re-run after any code change.
+6. Do not merge to `main`, deploy, restart live services, or alter production data without explicit user approval.
+
+## Status semantics
+
+- **PASS:** required test/acceptance completed and evidence archived.
+- **UNAVAILABLE:** capability is not exposed or cannot safely be tested in the current environment; reason and safe alternative required.
+- **BLOCKED:** known prerequisite or approval prevents execution.
+- **FAIL:** attempted check failed; preserve failure evidence and fix before proceeding.
+- **IN PROGRESS:** work has started but acceptance is incomplete.
+- **NOT STARTED:** no verified execution evidence exists.
 
 ## Colab-free execution decision (2026-11-27)
 
