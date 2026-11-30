@@ -5,6 +5,9 @@ python-dotenv>=1,<2
 requests>=2.32,<3
 psycopg[binary]>=3.2,<4
 
+# Local Modules (Required by app.py)
+-e .
+
 # Development and automated tests
 pytest>=9.0.3,<10
 pytest-cov>=6,<7
