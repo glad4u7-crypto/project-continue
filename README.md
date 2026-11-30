@@ -22,6 +22,7 @@ Project Continue organizes projects, tasks and dependencies, recommends actionab
 | 14 | Production Deployment & Operations | Authentication, signed sessions, project membership enforcement, verified SQLite backup/restore and health diagnostics merged; real-host acceptance remains separate |
 | 15 | Complete Integration | Merged to main; Colab acceptance: 170 focused test executions and 217 full-suite tests passed; manual browser/host gates pending |
 | 16 | Deployment & Final Delivery | Project-scoped checkpoint isolation merged; provider-neutral Docker/Compose deployment package and CI container smoke test added; live-host, HTTPS, durable-volume and restore evidence remain host-specific |
+| 20 | ChatGPT-Controlled Development Environment | Complete 142-unit checklist recorded; 52 evidence-backed PASS, 6 UNAVAILABLE, 84 NOT STARTED; not yet complete or merged |
 | 17 | Multi-Agent Manager | U01–U04 merged to main in PR #56 (`d145fd85745002ca800b0e9506a9bff8c6818e4f`); automated CI and real Streamlit/Chromium acceptance passed; live-host deployment and persistent-storage acceptance remain pending |
 
 ## Technology
@@ -103,6 +104,9 @@ The Phase 15 Colab acceptance run passed all six focused integration groups (170
 - Phase 16 backup & recovery guide: `docs/BACKUP-AND-RECOVERY-GUIDE.md`
 - Phase 16 checkpoint instructions: `docs/checkpoints/PC-P16-S001-TO-S008-DEPLOYMENT-FINAL-DELIVERY.md`
 - Phase 17 Multi-Agent Manager: `docs/PHASE-17-MULTI-AGENT-MANAGER.md`
+- Phase 20 plan: `docs/PHASE-20-CHATGPT-CONTROLLED-DEVELOPMENT-ENVIRONMENT.md`
+- Phase 20 complete 142-unit checklist: `docs/PHASE-20-UNIT-CHECKPOINT-REGISTER.md`
+- Phase 20 live progress tracker: `reports/Phase-20/PROGRESS-TRACKER.md`
 - Container deployment: `docs/CONTAINER-DEPLOYMENT.md`
 - Operator access provisioning CLI: `scripts/manage_access.py` (see the container deployment guide)
 - Authorization wiring audit / production release gate: `docs/SECURITY-AUTHORIZATION-WIRING-AUDIT.md`
