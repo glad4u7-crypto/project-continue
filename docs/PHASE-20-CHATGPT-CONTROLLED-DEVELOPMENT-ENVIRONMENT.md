@@ -1,11 +1,18 @@
 # Phase 20 — ChatGPT-Controlled Development Environment
 
-**Status:** PLANNED — baseline and checklist recorded; implementation has not started.  
+**Status:** ACTIVE — complete 142-unit checklist recorded; implementation and acceptance are tracked by evidence. Current register: 52 PASS, 6 UNAVAILABLE, 84 NOT STARTED (2026-11-30).  
 **Created:** 2026-11-27 (Asia/Kolkata)  
 **Repository:** `glad4u7-crypto/project-continue`  
 **Baseline branch:** `main`  
 **Baseline commit:** `d9165f1aea785f0c75a0b4c55405424532a422a6`  
 **Planning branch:** `docs/phase-20-master-checklist`
+
+## Canonical Phase 20 tracking documents
+
+- Complete A-to-Z checklist (14 parent phases and all 142 atomic checkpoints): [`docs/PHASE-20-UNIT-CHECKPOINT-REGISTER.md`](PHASE-20-UNIT-CHECKPOINT-REGISTER.md)
+- Live progress tracker and reconciled counters: [`reports/Phase-20/PROGRESS-TRACKER.md`](../reports/Phase-20/PROGRESS-TRACKER.md)
+
+The unit register is the source of truth for checkpoint status. A checkpoint is not PASS until its evidence is saved in the Evidence column. UNAVAILABLE is not PASS.
 
 ## 1. Outcome and non-negotiable requirements
 
