@@ -4,9 +4,9 @@ streamlit>=1.39,<2
 python-dotenv>=1,<2
 requests>=2.32,<3
 psycopg[binary]>=3.2,<4
-
-# Local Modules (Required by app.py)
--e .
+ui
+config
+database
 
 # Development and automated tests
 pytest>=9.0.3,<10
