@@ -1,8 +1,10 @@
 import { Router, Request, Response } from 'express';
 import { v4 as uuidv4 } from 'uuid';
-import { getProjectRepository } from '../database/runtime.py'; // Adjust import if needed, assuming this works in your environment
+import { getProjectRepository } from '../database/runtime.py';
 import { settings } from '../config.py';
 
+// In a real integration, the repository would be properly initialized via dependency injection
+// or a global store accessible to the express server.
 const repository = getProjectRepository(settings.database_path);
 const router = Router();
 
@@ -47,9 +49,11 @@ router.get('/logs', async (_req: Request, res: Response) => {
 
 // GET /automation/usage
 router.get('/usage', async (_req: Request, res: Response) => {
+  const workflows = repository.list_workflows();
+  const logs = repository.list_workflow_logs();
   res.json({
-    totalWorkflows: repository.list_workflows().length,
-    activeRuns: repository.list_workflow_logs().filter(l => l.status === 'running').length,
+    totalWorkflows: workflows.length,
+    activeRuns: logs.filter(l => l.status === 'running').length,
     successRate: 0.95
   });
 });
