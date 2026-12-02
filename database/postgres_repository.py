@@ -211,3 +211,23 @@ class PostgresProjectRepository:
                 item["payload"] = json.loads(item.pop("payload_json"))
                 items.append(item)
             return items
+
+    def save_workflow(self, wf_id: str, data: dict[str, Any]) -> None:
+        with self.database.transaction() as c:
+            c.execute("INSERT INTO workflows(id,data,updated_at) VALUES(%s,%s,%s) "
+                      "ON CONFLICT(id) DO UPDATE SET data=EXCLUDED.data, updated_at=EXCLUDED.updated_at",
+                      (wf_id, json.dumps(data), _now()))
+
+    def list_workflows(self) -> list[dict[str, Any]]:
+        with self.database.connection() as c:
+            return [json.loads(r["data"]) for r in c.execute("SELECT data FROM workflows")]
+
+    def log_workflow(self, log_id: str, data: dict[str, Any]) -> None:
+        with self.database.transaction() as c:
+            c.execute("INSERT INTO workflow_logs(id,data,updated_at) VALUES(%s,%s,%s) "
+                      "ON CONFLICT(id) DO UPDATE SET data=EXCLUDED.data, updated_at=EXCLUDED.updated_at",
+                      (log_id, json.dumps(data), _now()))
+
+    def list_workflow_logs(self) -> list[dict[str, Any]]:
+        with self.database.connection() as c:
+            return [json.loads(r["data"]) for r in c.execute("SELECT data FROM workflow_logs")]
