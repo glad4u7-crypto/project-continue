@@ -8,14 +8,14 @@ from __future__ import annotations
 
 from database.postgres_connection import PostgresDatabase
 
-POSTGRES_SCHEMA_VERSION = 2
+POSTGRES_SCHEMA_VERSION = 3
 
 POSTGRES_SCHEMA_STATEMENTS = (
     """CREATE TABLE IF NOT EXISTS pc_schema_version (
         id SMALLINT PRIMARY KEY CHECK (id = 1),
         version INTEGER NOT NULL
     )""",
-    """INSERT INTO pc_schema_version (id, version) VALUES (1, 2)
+    """INSERT INTO pc_schema_version (id, version) VALUES (1, 3)
        ON CONFLICT (id) DO NOTHING""",
     """CREATE TABLE IF NOT EXISTS projects (
         id TEXT PRIMARY KEY,
@@ -54,6 +54,16 @@ POSTGRES_SCHEMA_STATEMENTS = (
         event_type TEXT NOT NULL,
         payload_json TEXT NOT NULL DEFAULT '{}',
         created_at TEXT NOT NULL
+    )""",
+    """CREATE TABLE IF NOT EXISTS workflows (
+        id TEXT PRIMARY KEY,
+        data TEXT NOT NULL,
+        updated_at TEXT NOT NULL
+    )""",
+    """CREATE TABLE IF NOT EXISTS workflow_logs (
+        id TEXT PRIMARY KEY,
+        data TEXT NOT NULL,
+        updated_at TEXT NOT NULL
     )""",
     """CREATE TABLE IF NOT EXISTS pc_users (
         id TEXT PRIMARY KEY,
